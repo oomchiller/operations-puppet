@@ -1,0 +1,24 @@
+name: Sync Fork
+
+on:
+  schedule:
+    # Запуск каждые 6 часов (можно настроить по расписанию cron)
+    - cron: '0 */6 * * *'
+  workflow_dispatch: # Позволяет запускать синхронизацию вручную кнопкой
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync upstream changes
+        run: |
+          gh api \
+            --method POST \
+            -H "Accept: application/vnd.github+json" \
+            /repos/${{ github.repository }}/merge-upstream \
+            -f branch="production"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

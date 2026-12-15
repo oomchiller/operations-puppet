@@ -256,7 +256,7 @@ profile::services_proxy::envoy::listeners:
   - name: revision-feature-counts
     port: 6075
     service: revision-feature-counts
-    timeout: "10s"
+    timeout: "25s"
     sets_sni: true
     keepalive: "4s"
   # Non-discovery records
@@ -685,6 +685,12 @@ profile::services_proxy::envoy::listeners:
     # while doing so; raise both the request and stream-idle timeouts (T441983#12496321).
     timeout: "1800s"
     idle_timeout: "1800s"
+    keepalive: "4s"
+    sets_sni: true
+  - name: tool-server
+    port: 6523
+    service: tool-server
+    timeout: "30s"
     keepalive: "4s"
     sets_sni: true
   - name: wikifunctions-python-evaluator-staging

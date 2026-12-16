@@ -54,10 +54,6 @@ profile::kubernetes::deployment_server::services:
       usernames:
         - name: device-analytics
         - name: device-analytics-deploy
-    dmarc-tools:
-      usernames:
-        - name: dmarc-tools
-        - name: dmarc-tools-deploy
     echostore:
       usernames:
         - name: echostore
@@ -206,10 +202,6 @@ profile::kubernetes::deployment_server::services:
       usernames:
         - name: mw-wikifunctions
         - name: mw-wikifunctions-deploy
-    ncmonitor:
-      usernames:
-        - name: ncmonitor
-        - name: ncmonitor-deploy
     opentelemetry-collector:
       usernames:
         - name: opentelemetry-collector
@@ -218,10 +210,6 @@ profile::kubernetes::deployment_server::services:
       usernames:
         - name: page-analytics
         - name: page-analytics-deploy
-    parsedmarc:
-      usernames:
-        - name: parsedmarc
-        - name: parsedmarc-deploy
     proton:
       usernames:
         - name: proton
@@ -1190,6 +1178,10 @@ profile::kubernetes::deployment_server::services:
       usernames:
         - name: codesearch
         - name: codesearch-deploy
+    dmarc-tools:
+      usernames:
+        - name: dmarc-tools
+        - name: dmarc-tools-deploy
     etherpad:
       usernames:
         - name: etherpad
@@ -1214,6 +1206,10 @@ profile::kubernetes::deployment_server::services:
       usernames:
         - name: miscweb
         - name: miscweb-deploy
+    ncmonitor:
+      usernames:
+        - name: ncmonitor
+        - name: ncmonitor-deploy
     oncall:
       usernames:
         - name: oncall
@@ -1222,6 +1218,10 @@ profile::kubernetes::deployment_server::services:
       usernames:
         - name: pampinus
         - name: pampinus-deploy
+    parsedmarc:
+      usernames:
+        - name: parsedmarc
+        - name: parsedmarc-deploy
     redioscope:
       usernames:
         - name: redioscope

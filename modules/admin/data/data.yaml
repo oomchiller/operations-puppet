@@ -1961,6 +1961,7 @@ users:
     email: ssapaty@wikimedia.org
     ssh_keys:
       - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIPdrixGRifTVF37EERRm1qFqrpSC1OEcraBUrgtRdriqAAAABHNzaDo= komla_primary_ykey_5_nfc
+      - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIIkqSDXQHlJQxlNE33PVA6w76HjKlDybzf1Z1jtFKdylAAAABHNzaDo= komla_secondary_ykey_5_nfc
   krinkle:
     ensure: present
     gid: 500
@@ -3522,7 +3523,7 @@ users:
     realname: Keith Herron
     ssh_keys:
       - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIOidsqsK5AaanOt4dc7laWSsEpUgC2lmLtd8LzyPgURBAAAABHNzaDo= Yubikey-USB-C
-      - ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBGpnYTTqqhxMFBvHT2Muj3vXUhASg32ybeGx/Cs9AUTRI/bDBppKhpUktVrjno9NM3fwvi3Gq0kZXmkCmr7s8wU= roygbiv-enclave
+      - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBkaCNIfpOprn5s7aNt35GPFB1dnth61pSDIxTlvOsbrAAAABHNzaDo= Yubikey-USB-A
     uid: 17187
     email: kherron@wikimedia.org
   dworley:
@@ -5576,7 +5577,7 @@ users:
     email: ddesouza-ctr@wikimedia.org
     uid: 39452
     gid: 500
-    expiry_date: "2026-12-31"
+    expiry_date: "2027-06-30"
     expiry_contact: bgerdemann@wikimedia.org
     ssh_keys:
       - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIEzDRfbRkE0yP5whLYCyvL3p9PV3iqN+s60NZq9GvWvKAAAABHNzaDo=

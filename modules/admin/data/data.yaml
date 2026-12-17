@@ -239,7 +239,8 @@ groups:
               santhosh, cmelo, musikanimal, mszwarc, ebomani, javiermonton,
               a-pizzata, seanleong-wmde, itamar, volker-e, otto, bearloga, akhatun, kareid, pham,
               alexsanford, emc-wmf, mpostoronca, dsantamaria, lerickson, rscout, ealbizzati,
-              chlod, derenrich, cooltey, wrai, cklimas, dpislaru, lwatson, tsev, greyolson, dhardy, southparkfan, mazevedo]
+              chlod, derenrich, cooltey, wrai, cklimas, dpislaru, lwatson, tsev, greyolson, dhardy, southparkfan, mazevedo,
+              mtozzi]
     system_members: [mwbuilder, mwpresync, spiderpig, fundraising-data-uploader]
     privileges: ['ALL = (www-data,mwdeploy,scap,mwpresync,spiderpig,fundraising-data-uploader) NOPASSWD: ALL',
                  'ALL = NOPASSWD: /usr/sbin/apache2ctl',
@@ -1059,7 +1060,7 @@ groups:
               bearloga, brouberol, btullis, catherinekelsey, dr0ptp4kt, ebysans,
               fab, gkyziridis, gmodena, htriedman, javiermonton, kcvelaga, kevinbazira, kharlan,
               lerickson, mforns, milimetric, ozge, pfischer, ryankemper, tchin, trueg,
-              wmf-ldlulisa, xcollazo]
+              wmf-ldlulisa, xcollazo, mtozzi]
   analytics-wikidata-users:
     gid: 952
     description: Group owning wikidata-related data in HDFS
@@ -6354,7 +6355,8 @@ users:
     email: yliou@wikimedia.org
     uid: 35756
     gid: 500
-    ssh_keys: []
+    ssh_keys:
+      - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIJeJfye5/zsFN6LPFou+k9P6B8nfsVz0VXT8b1tqDXSZAAAABHNzaDo= yubi_primary
     krb: present
   ceec:
     ensure: present
@@ -7301,7 +7303,9 @@ users:
     email: bliviero@wikimedia.org
     uid: 102006
     gid: 500
-    ssh_keys: []
+    ssh_keys:
+      - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIEUBafLiHpQBz5qz6FCWWcaEX8EyX/T9ZBQSjvQfgucKAAAABHNzaDo= wmftoken1
+      - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIN9we2K167pBzrunLKUl7AfZs2A+gfppiiqv73xJBUt0AAAABHNzaDo= wmftoken2
   echukwukere:
     ensure: present
     realname: Emeka Chukwukere
@@ -7414,7 +7418,8 @@ users:
     uid: 100566
     gid: 500
     krb: present
-    ssh_keys: []
+    ssh_keys:
+      - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIM8MpumUn7JZr9723LZgpxkoVy6wtyAoOoYZIDd8K3grAAAABHNzaDo= SSHAccess
   dkertesz:
     ensure: present
     uid: 103213

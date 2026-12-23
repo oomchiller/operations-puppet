@@ -636,7 +636,7 @@ groups:
   wdqs-admins:
     gid: 755
     description: Admins for the WikiData Query Service project
-    members: [hoo, ebernhardson, dcausse, addshore, pfischer, dr0ptp4kt, gmodena, trueg, lerickson, mtozzi]
+    members: [hoo, ebernhardson, dcausse, addshore, pfischer, dr0ptp4kt, gmodena, trueg, lerickson, mtozzi, gaiarajan]
     privileges: ['ALL = NOPASSWD: /usr/sbin/service wdqs-blazegraph *',
                  'ALL = NOPASSWD: /usr/sbin/service wdqs-categories *',
                  'ALL = NOPASSWD: /usr/sbin/service wdqs-updater *',
@@ -660,7 +660,7 @@ groups:
   wdqs-roots:
     gid: 806
     description: Root level access for WikiData Query Service project
-    members: [hoo, ebernhardson, dcausse, addshore, pfischer, dr0ptp4kt, gmodena, trueg, lerickson, mtozzi]
+    members: [hoo, ebernhardson, dcausse, addshore, pfischer, dr0ptp4kt, gmodena, trueg, lerickson, mtozzi, gaiarajan]
     privileges: ['ALL = (ALL) NOPASSWD: ALL']
     approval:
       - Guillaume Lederrey
@@ -1060,12 +1060,12 @@ groups:
               bearloga, brouberol, btullis, catherinekelsey, dr0ptp4kt, ebysans,
               fab, gkyziridis, gmodena, htriedman, javiermonton, kcvelaga, kevinbazira, kharlan,
               lerickson, mforns, milimetric, ozge, pfischer, ryankemper, tchin, trueg,
-              wmf-ldlulisa, xcollazo, mtozzi]
+              wmf-ldlulisa, xcollazo, mtozzi, gaiarajan]
   analytics-wikidata-users:
     gid: 952
     description: Group owning wikidata-related data in HDFS
     # analytics-admins are members so that they can deploy the airflow instance of this team.
-    members: [*analytics_admins_members, &analytics_wikidata_users_members [gmodena, lerickson, trueg, mtozzi]]
+    members: [*analytics_admins_members, &analytics_wikidata_users_members [gmodena, lerickson, trueg, mtozzi, gaiarajan]]
     system_members: [analytics-wikidata]
     privileges: ['ALL = (analytics-wikidata) NOPASSWD: ALL']
     approval:
@@ -4104,6 +4104,7 @@ users:
     realname: Martin Urbanec
     ssh_keys:
       - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIK8+UK+B0WGKkTV9d1GloH/X1/UMPa7zELR+abKYtxnNAAAABHNzaDo= yubikey-usbc-main
+      - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAID3I0ECWeoaL0yPsFTciFoKxU7Isow+i7Ycy7Rjudv16AAAABHNzaDo= yubikey_usbc_spare
     uid: 13367
     email: murbanec@wikimedia.org
     krb: present
@@ -6500,6 +6501,7 @@ users:
     ssh_keys:
       - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIGE+LXzvP8n4KGRJmFhycvfy6QIU6ca9q+SzM8nmcdiZAAAABHNzaDo= Yubikey-USB-A
       - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIBYiZaqYqDccJOreGZ8MqhNIqHEM1pKUwYCaqNbD7H1VAAAABHNzaDo= key-main
+      - sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIB2YrguDSWkKER4mOoRg0DIElhWVGND+PZmGFsp8QecEAAAABHNzaDo= okey
   mszabo:
     ensure: absent
     gid: 500
